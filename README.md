@@ -1,8 +1,13 @@
-# Notes
-1. [Pipelines - Closures]()
-2. [Immutable Paths - ]()
-3. [Undo Redo]()# js-lab
+# Notes and Files
+1. [Pipelines - Closures](./1-pipelines.js)
+2. [Immutable Paths - ](./2-immutable-paths.js)
+3. [Undo Redo](./3-undo-redo.js)
+4. [Retry with backoff and jitter](./4-retry-with-backoff.js)
+5. [Task Pool](./5-task-pool.js)
 
+---
+
+All Notes: [Here](https://drive.google.com/drive/folders/1ffR27y7fYtBIoli6RbK7u9q0SbhLn9Qq)
 
 
 # Chapter 4: Retry with Back-off — Tasks
