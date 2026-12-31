@@ -1,0 +1,741 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "OAaAvzvohxqAQBJWKVh2k",
+      "type": "rectangle",
+      "x": 1560.3615833037056,
+      "y": -446.225247440492,
+      "width": 570.5265486789833,
+      "height": 81.83321454336757,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aG",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 5451809,
+      "version": 356,
+      "versionNonce": 1131542767,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "tJfLWRmcxNPXMXu2QMCBF"
+        }
+      ],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "created": 1798736136714
+    },
+    {
+      "id": "tJfLWRmcxNPXMXu2QMCBF",
+      "type": "text",
+      "x": 1694.8841655045253,
+      "y": -433.30503582778397,
+      "width": 301.48138427734375,
+      "height": 55.992791317951394,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aH",
+      "roundness": null,
+      "seed": 1436189697,
+      "version": 512,
+      "versionNonce": 465765135,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "text": "5 - Task Pool",
+      "fontSize": 44.794233054361115,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "OAaAvzvohxqAQBJWKVh2k",
+      "originalText": "5 - Task Pool",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "created": 1798736136714,
+      "labelPosition": null,
+      "baseFontSize": null
+    },
+    {
+      "id": "2sRxJVy3JZWmlK_aiRIfg",
+      "type": "rectangle",
+      "x": 2385.4253620864547,
+      "y": -301.7719697942748,
+      "width": 344.55564086010804,
+      "height": 480.9280838575257,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aI",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1384930273,
+      "version": 339,
+      "versionNonce": 1974323503,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "created": 1798736136714
+    },
+    {
+      "id": "BRG0D_1ceJ0tgVQF8I0h_",
+      "type": "text",
+      "x": 2513.69884776824,
+      "y": -260.3673003571969,
+      "width": 98.54725413338701,
+      "height": 35.19546882842659,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aJ",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 657995713,
+      "version": 216,
+      "versionNonce": 1855638351,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "text": "jargons",
+      "fontSize": 28.15637506274127,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "jargons",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "created": 1798736136714,
+      "labelPosition": null,
+      "baseFontSize": null
+    },
+    {
+      "id": "h929zWYEvaivOJ-xbI_wA",
+      "type": "text",
+      "x": 2438.1885691908883,
+      "y": -192.21607435306169,
+      "width": 131.63100264360233,
+      "height": 70.39093765685318,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aK",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1438488481,
+      "version": 227,
+      "versionNonce": 1659013487,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "text": "1. Thunks\n2. Pool",
+      "fontSize": 28.15637506274127,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1. Thunks\n2. Pool",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "created": 1798736136714,
+      "labelPosition": null,
+      "baseFontSize": null
+    },
+    {
+      "id": "kx_ZsU4-yBhoeIcdPVzpD",
+      "type": "arrow",
+      "x": 2423.660439586427,
+      "y": -174.31586733770916,
+      "width": 321.32260571008,
+      "height": 157.97268337714578,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aL",
+      "roundness": null,
+      "seed": 1884027777,
+      "version": 408,
+      "versionNonce": 1195825647,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -165.54131645107805,
+          0
+        ],
+        [
+          -165.54131645107805,
+          157.97268337714578
+        ],
+        [
+          -321.32260571008,
+          157.97268337714578
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": {
+        "elementId": "EL6_fc4loXMK4170teKFQ",
+        "fixedPoint": [
+          1.017033054771917,
+          0.4992295886123565
+        ],
+        "focus": 0,
+        "gap": 1,
+        "mode": "orbit"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null,
+      "created": 1798736136714
+    },
+    {
+      "id": "EL6_fc4loXMK4170teKFQ",
+      "type": "rectangle",
+      "x": 1638.991460254486,
+      "y": -147.2018696185229,
+      "width": 455.586346429785,
+      "height": 262.1212537135276,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aM",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 388162401,
+      "version": 332,
+      "versionNonce": 1972648367,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "kx_ZsU4-yBhoeIcdPVzpD",
+          "type": "arrow"
+        },
+        {
+          "type": "text",
+          "id": "YlMvaQScjvDnPlFsd6RZe"
+        },
+        {
+          "id": "Svd71Yo44UJH_gCLjmzMf",
+          "type": "arrow"
+        },
+        {
+          "id": "3l1giaHO8YKI-lI3K2IhF",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "created": 1798736136714
+    },
+    {
+      "id": "YlMvaQScjvDnPlFsd6RZe",
+      "type": "text",
+      "x": 1645.7511404273862,
+      "y": -112.12888502110434,
+      "width": 442.0669860839844,
+      "height": 191.9752845186905,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aN",
+      "roundness": null,
+      "seed": 915525441,
+      "version": 472,
+      "versionNonce": 2036280271,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288325,
+      "link": null,
+      "locked": false,
+      "text": "A thunk is a zero-argument\nfunction that delays work until you\ncall it, and\n\npool is a manager that runs only a\nfixed number of thunks at a time.",
+      "fontSize": 25.596704602492064,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "EL6_fc4loXMK4170teKFQ",
+      "originalText": "A thunk is a zero-argument function that delays work until you call it, and\n\npool is a manager that runs only a fixed number of thunks at a time.",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "created": 1798736136714,
+      "labelPosition": null,
+      "baseFontSize": null
+    },
+    {
+      "id": "DpgA7EXE7L7jFGa2voR2_",
+      "type": "rectangle",
+      "x": 1868.7492311267192,
+      "y": 428.28876531819077,
+      "width": 890.6557227917165,
+      "height": 505,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aO",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 83377953,
+      "version": 922,
+      "versionNonce": 1487883343,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "Svd71Yo44UJH_gCLjmzMf",
+          "type": "arrow"
+        },
+        {
+          "type": "text",
+          "id": "a81_U2YyPRc7CFT_l5xQx"
+        },
+        {
+          "id": "wh8UoaI5va2E9FPIerIMN",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1798743288326,
+      "link": null,
+      "locked": false,
+      "created": 1798736136714
+    },
+    {
+      "id": "a81_U2YyPRc7CFT_l5xQx",
+      "type": "text",
+      "x": 1873.7492311267192,
+      "y": 433.28876531819077,
+      "width": 859.0992431640625,
+      "height": 495,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aP",
+      "roundness": null,
+      "seed": 1086698241,
+      "version": 776,
+      "versionNonce": 2025777775,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288326,
+      "link": null,
+      "locked": false,
+      "text": "\n    a = [1,2,3].map((id) => fetchUser(id));\n\n    b = [1,2,3].map((id) => () => fetchUser(id));   \n    //Thunk\n\n\n    const add5 = (n) => {return 5+n}\n    const thunk = () => add5(2)\n    console.log(thunk)  //func anonymous\n    console.log(thunk());   //we are not required to pass the arg again\n\n\n\n    //call the thunks\n    for (let task of b) {\n        console.log(task())\n    }",
+      "fontSize": 22,
+      "fontFamily": 8,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "DpgA7EXE7L7jFGa2voR2_",
+      "originalText": "\n    a = [1,2,3].map((id) => fetchUser(id));\n\n    b = [1,2,3].map((id) => () => fetchUser(id));   \n    //Thunk\n\n\n    const add5 = (n) => {return 5+n}\n    const thunk = () => add5(2)\n    console.log(thunk)  //func anonymous\n    console.log(thunk());   //we are not required to pass the arg again\n\n\n\n    //call the thunks\n    for (let task of b) {\n        console.log(task())\n    }",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "created": 1798736136714,
+      "labelPosition": null,
+      "baseFontSize": null
+    },
+    {
+      "id": "Svd71Yo44UJH_gCLjmzMf",
+      "type": "arrow",
+      "x": 1911.2664067507599,
+      "y": 136.42161583237157,
+      "width": 507.2258734664895,
+      "height": 274.3900672292341,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aQ",
+      "roundness": null,
+      "seed": 779725537,
+      "version": 749,
+      "versionNonce": 145435855,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288326,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          137.19503361461705
+        ],
+        [
+          507.2258734664895,
+          137.19503361461705
+        ],
+        [
+          507.2258734664895,
+          274.3900672292341
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "EL6_fc4loXMK4170teKFQ",
+        "fixedPoint": [
+          0.5976363177473691,
+          1.0820316225133986
+        ],
+        "focus": 0,
+        "gap": 0,
+        "mode": "orbit"
+      },
+      "endBinding": {
+        "elementId": "DpgA7EXE7L7jFGa2voR2_",
+        "fixedPoint": [
+          0.6172340614029713,
+          -0.03460808367640614
+        ],
+        "focus": 0,
+        "gap": 1,
+        "mode": "orbit"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null,
+      "created": 1798736136714
+    },
+    {
+      "id": "R1558PeqaJ-SdpYZFIV91",
+      "type": "ellipse",
+      "x": 1381.2567137867131,
+      "y": 215.51852747310318,
+      "width": 288.5101181442725,
+      "height": 226,
+      "angle": 0,
+      "strokeColor": "#343a40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aR",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1453565633,
+      "version": 474,
+      "versionNonce": 1869265647,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "3l1giaHO8YKI-lI3K2IhF",
+          "type": "arrow"
+        },
+        {
+          "type": "text",
+          "id": "lGHAIqf1-Tvy6GaAMXpg_"
+        },
+        {
+          "id": "wh8UoaI5va2E9FPIerIMN",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1798743288326,
+      "created": 1798737128798,
+      "link": null,
+      "locked": false,
+      "arc": null
+    },
+    {
+      "id": "lGHAIqf1-Tvy6GaAMXpg_",
+      "type": "text",
+      "x": 1434.7580423684758,
+      "y": 253.6154611990233,
+      "width": 181.5,
+      "height": 150,
+      "angle": 0,
+      "strokeColor": "#343a40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 2,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aS",
+      "roundness": null,
+      "seed": 65218209,
+      "version": 256,
+      "versionNonce": 257131791,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288326,
+      "created": 1798737169013,
+      "link": null,
+      "locked": false,
+      "text": "A thunk is a special\ntype of callback\nfunction that takes no\narguments. We pass it\nanother piece of code\nto run later, and it\nuses a closure to\nremember its data.",
+      "fontSize": 15,
+      "baseFontSize": null,
+      "fontFamily": 8,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "R1558PeqaJ-SdpYZFIV91",
+      "originalText": "A thunk is a special type of callback function that takes no arguments. We pass it another piece of code to run later, and it uses a closure to remember its data.",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "3l1giaHO8YKI-lI3K2IhF",
+      "type": "arrow",
+      "x": 1638.349775830076,
+      "y": 104.51711604692696,
+      "width": 73.09183834968178,
+      "height": 108.77238677509541,
+      "angle": 0,
+      "strokeColor": "#343a40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 2,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aT",
+      "roundness": null,
+      "seed": 15182465,
+      "version": 1056,
+      "versionNonce": 325733231,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288327,
+      "created": 1798737135250,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -73.09183834968178,
+          0
+        ],
+        [
+          -73.09183834968178,
+          108.77238677509541
+        ]
+      ],
+      "startBinding": {
+        "elementId": "EL6_fc4loXMK4170teKFQ",
+        "mode": "orbit",
+        "fixedPoint": [
+          -0.0014084803669786863,
+          0.9603150530500422
+        ],
+        "focus": 0
+      },
+      "endBinding": {
+        "elementId": "R1558PeqaJ-SdpYZFIV91",
+        "mode": "orbit",
+        "fixedPoint": [
+          0.6377635033294373,
+          -0.009862940933986002
+        ],
+        "focus": 0
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "wh8UoaI5va2E9FPIerIMN",
+      "type": "arrow",
+      "x": 1669.2119119161343,
+      "y": 295.1634498072615,
+      "width": 193.3696335587501,
+      "height": 385.6758155109293,
+      "angle": 0,
+      "strokeColor": "#343a40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 2,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aU",
+      "roundness": null,
+      "seed": 376484449,
+      "version": 736,
+      "versionNonce": 504169871,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798743288327,
+      "created": 1798737266199,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          96.68481677937507,
+          0
+        ],
+        [
+          96.68481677937507,
+          385.6758155109293
+        ],
+        [
+          193.3696335587501,
+          385.6758155109293
+        ]
+      ],
+      "startBinding": {
+        "elementId": "R1558PeqaJ-SdpYZFIV91",
+        "mode": "orbit",
+        "fixedPoint": [
+          0.9980766012006078,
+          0.35241116077061196
+        ],
+        "focus": 0
+      },
+      "endBinding": {
+        "elementId": "DpgA7EXE7L7jFGa2voR2_",
+        "mode": "orbit",
+        "fixedPoint": [
+          -0.006924881852779551,
+          0.5001
+        ],
+        "focus": 0
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null,
+      "lastCommittedPoint": null
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
